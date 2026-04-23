@@ -10,7 +10,7 @@
 
 ## New Skill Details (if applicable)
 
-**Skill name:** `obul-`
+**Skill name:** `polymer-pay-`
 **Category:**
 - [ ] infrastructure
 - [ ] web-scraping
@@ -25,8 +25,8 @@
 ## Checklist
 
 - [ ] SKILL.md follows the template structure
-- [ ] Name starts with `obul-` prefix
-- [ ] Frontmatter includes `metadata.obul-skill` with emoji and OBUL_API_KEY
+- [ ] Name starts with `polymer-pay-` prefix
+- [ ] Frontmatter includes `metadata.polymer-pay-skill` with emoji and POLYMER_PAY_API_KEY
 - [ ] Frontmatter includes `registries: {}`
 - [ ] Title is `# ServiceName` (not `# ServiceName Operations`)
 - [ ] **Authentication section exists** with Base URL and headers

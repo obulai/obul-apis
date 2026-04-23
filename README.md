@@ -1,23 +1,23 @@
-# Obul API Marketplace
+# Polymer Pay API Marketplace
 
-Obul is the **universal API gateway for the agent economy**. It proxies requests to x402-enabled APIs and handles payment automatically — no crypto wallet, no USDC, no gas fees. One `OBUL_API_KEY`, consolidated billing, scoped keys with spending caps. Pay-per-use access to any supported service.
+Polymer Pay is the **universal API gateway for the agent economy**. It proxies requests to x402-enabled APIs and handles payment automatically — no crypto wallet, no USDC, no gas fees. One `POLYMER_PAY_API_KEY`, consolidated billing, scoped keys with spending caps. Pay-per-use access to any supported service.
 
 ## What is x402?
 
-[x402](https://www.x402.org/) is an open payment protocol (by Coinbase) that uses HTTP 402 for instant, per-request stablecoin payments. Obul abstracts x402 away entirely — you just make normal HTTP Started
+[x402](https://www.x402.org/) is an open payment protocol (by Coinbase) that uses HTTP 402 for instant, per-request stablecoin payments. Polymer Pay abstracts x402 away entirely — you just make normal HTTP Started
 
 1. requests.
 
-## Getting **Sign up** at [my.obul.ai](https://my.obul.ai) (free, ~30 seconds)
+## Getting **Sign up** at [my.pay.polymerlabs.org/dashboard/api-keys](https://my.pay.polymerlabs.org/dashboard/api-keys) (free, ~30 seconds)
 2. **Set your API key** as an environment variable:
    ```sh
-   export OBUL_API_KEY="your-key-here"
+   export POLYMER_PAY_API_KEY="polymer_pay_live_139f82dc-aef7-4060-bbbf-c96e018e"
    ```
 3. **Make requests** through the proxy. URL pattern:
    ```
-   https://proxy.obul.ai/proxy/{scheme}/{host}{path}
+   https://pay.polymerlabs.org/proxy/{scheme}/{host}{path}
    ```
-   All requests must include the `x-obul-api-key` header.
+   All requests must include the `x-polymer-pay-api-key` header.
 
 ## Available APIs by Category
 
@@ -27,7 +27,7 @@ Obul is the **universal API gateway for the agent economy**. It proxies requests
 | **Entertainment** | Image Gen, Audio Gen, Video Gen, Prediction, Weather, Travel | 10 |
 | **Productivity** | Search, Research, SERP, Scraping, Data, Document, Extraction, Enrichment, Intelligence, Signals | 32 |
 | **Social Media** | Twitter, Far caster, Reddit, Multi-platform | 5 |
-| **Obul** | Infrastructure, Tool | 3 |
+| **Polymer Pay** | Infrastructure, Tool | 3 |
 
 ### Coding (11 APIs)
 LLM, Zai, Pinata, DIDit, Textbelt, Chronos, Nansen, Spraay, x402engine-chain, Dome
@@ -41,7 +41,7 @@ Firecrawl, Exa, Jina, Linkup, Parallel, Perplexity, Tavily, SearchAPI, Valyu, Sy
 ### Social Media (5 APIs)
 Twit, ClawAPI X, Neynar, Reddit, Scrape-Creators
 
-### Obul (3 APIs)
+### Polymer Pay (3 APIs)
 Proxy, CLI, API Finder
 
 ## API Finder
@@ -51,23 +51,23 @@ Need help finding the right API? Use the **API Finder** skill to search, browse,
 ### Quick Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/obulai/obul-apis/main/skills/obul-api-finder/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/polymerpay/polymer-pay-apis/main/skills/polymer-pay-api-finder/install.sh | bash
 ```
 
 ### Usage
 
 ```bash
 # Search for an API by keyword
-node skills/obul-api-finder/scripts/search.js "scrape website"
+node skills/polymer-pay-api-finder/scripts/search.js "scrape website"
 
 # List all APIs in a category
-node skills/obul-api-finder/scripts/list.js "web-scraping"
+node skills/polymer-pay-api-finder/scripts/list.js "web-scraping"
 
 # Get details about a specific skill
-node skills/obul-api-finder/scripts/fetch.js obul-firecrawl
+node skills/polymer-pay-api-finder/scripts/fetch.js polymer-pay-firecrawl
 
 # Install a skill to ~/.claude/skills/
-node skills/obul-api-finder/scripts/install.js obul-firecrawl
+node skills/polymer-pay-api-finder/scripts/install.js polymer-pay-firecrawl
 ```
 
 ## Use Cases
@@ -81,7 +81,7 @@ Just ran a full prospect enrichment pipeline, without writing a single line of c
 3. **Found a phone number** (Tomba)
 4. **Ready to send an SMS** (Textbelt)
 
-That's 4 different APIs, stitched together in one conversation. Every API on Obul works as a Claude Code skill — just install and go.
+That's 4 different APIs, stitched together in one conversation. Every API on Polymer Pay works as a Claude Code skill — just install and go.
 
 ### Single Skill Examples
 
@@ -98,7 +98,7 @@ That's 4 different APIs, stitched together in one conversation. Every API on Obu
 - **Content Pipeline**: Search (Perplexity) → Scrape (Firecrawl) → Publish (Neynar)
 - **Security Audit**: Scrape Contract (Etherscan/Ordiscan) → Analyze (Blocksec) → Report (Orac)
 
-These APIs work seamlessly in **OpenClaw**, **TinyClaw**, or **vanilla Claude Code** — just add your `OBUL_API_KEY` and start building.
+These APIs work seamlessly in **OpenClaw**, **TinyClaw**, or **vanilla Claude Code** — just add your `POLYMER_PAY_API_KEY` and start building.
 
 ## Audit Script Usage
 
@@ -119,7 +119,7 @@ npm run audit
 Run one skill only:
 
 ```bash
-npm run audit -- --skill obul-agentmail
+npm run audit -- --skill polymer-pay-agentmail
 ```
 
 Use endpoint overrides:
@@ -131,7 +131,7 @@ npm run audit -- --overrides scripts/endpoint-overrides.json
 Run one skill with overrides and update an existing results JSON (upsert by skill):
 
 ```bash
-npm run audit -- --skill obul-agentmail --overrides scripts/endpoint-overrides.json --results-json scripts/audit-results/<run-id>/results.json
+npm run audit -- --skill polymer-pay-agentmail --overrides scripts/endpoint-overrides.json --results-json scripts/audit-results/<run-id>/results.json
 ```
 
 Write output JSON to a custom path:

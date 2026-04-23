@@ -1,13 +1,13 @@
 # Skill Registries
 
-Where to publish Obul skills so agents and developers can discover them.
+Where to publish Polymer Pay skills so agents and developers can discover them.
 
 Skills fall into two categories for registry purposes:
 
 - **Own x402 endpoints** (hosted at `*.x402endpoints.com`) — publish to both x402 endpoint registries and agent skill registries
 - **Third-party x402 endpoints** (e.g., CoinGecko, Browserbase) — publish to agent skill registries only
 
-**Slug convention:** The published slug is `obul-` prefixed to the skill name (e.g., `obul-browserbase`, `obul-firecrawl`).
+**Slug convention:** The published slug is `polymer-pay-` prefixed to the skill name (e.g., `polymer-pay-browserbase`, `polymer-pay-firecrawl`).
 
 ## Quick Reference
 
