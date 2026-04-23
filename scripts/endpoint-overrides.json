@@ -1,17 +1,17 @@
 {
-  "obul-agentmail": {
+  "polymer-pay-agentmail": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
         "method": "POST",
         "url": "https://x402.api.agentmail.to/v0/inboxes",
         "body": {
-          "username": "obul-agent-{{timestamp}}"
+          "username": "polymer-pay-agent-{{timestamp}}"
         }
       }
     ]
   },
-  "obul-chronos": {
+  "polymer-pay-chronos": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
@@ -20,7 +20,7 @@
       }
     ]
   },
-  "obul-sybil": {
+  "polymer-pay-sybil": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
@@ -44,7 +44,7 @@
       }
     ]
   },
-  "obul-notte": {
+  "polymer-pay-notte": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
@@ -56,7 +56,7 @@
       }
     ]
   },
-  "obul-nyne": {
+  "polymer-pay-nyne": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
@@ -68,7 +68,7 @@
       }
     ]
   },
-  "obul-pinata": {
+  "polymer-pay-pinata": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "obul-zai": {
+  "polymer-pay-zai": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {
@@ -93,7 +93,7 @@
       }
     ]
   },
-  "obul-riveter": {
+  "polymer-pay-riveter": {
     "preferredEndpointIndex": 0,
     "testEndpoints": [
       {

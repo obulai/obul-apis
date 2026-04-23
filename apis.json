@@ -1,14 +1,14 @@
 {
-  "name": "Obul API Marketplace",
-  "description": "Collection of pay-per-use APIs accessed through the Obul proxy (proxy.obul.ai). Each API is wrapped as a skill for AI agents.",
+  "name": "Polymer Pay API Marketplace",
+  "description": "Collection of pay-per-use APIs accessed through the Polymer Pay proxy (pay.polymerlabs.org). Each API is wrapped as a skill for AI agents.",
   "version": "1.0.0",
   "apis": [
     {
-      "name": "obul-proxy",
-      "category": "obul",
-      "skill": "obul-proxy",
-      "description": "Proxy any request through Obul to access x402 APIs with automatic payment handling",
-      "homepage": "https://obul.ai",
+      "name": "polymer-pay-proxy",
+      "category": "polymer-pay",
+      "skill": "polymer-pay-proxy",
+      "description": "Proxy any request through Polymer Pay to access x402 APIs with automatic payment handling",
+      "homepage": "https://pay.polymerlabs.org/",
       "endpoints": [
         {
           "path": "/healthz",
@@ -28,69 +28,69 @@
       "provider": "dynamic"
     },
     {
-      "name": "obul-llm",
+      "name": "polymer-pay-llm",
       "category": "infrastructure",
-      "skill": "obul-llm",
+      "skill": "polymer-pay-llm",
       "description": "Access LLMs (GPT-4o, Claude, etc.) via category routing with cheapest-first provider selection and automatic failover",
-      "homepage": "https://obul.ai"
+      "homepage": "https://pay.polymerlabs.org/"
     },
     {
-      "name": "obul-api-finder",
-      "category": "obul",
-      "skill": "obul-api-finder",
-      "description": "Search, fetch, and install Obul API skills. Self-contained skill management tool.",
-      "homepage": "https://github.com/dpbmaverick98/obul-apis/tree/main/skills/obul-api-finder",
+      "name": "polymer-pay-api-finder",
+      "category": "polymer-pay",
+      "skill": "polymer-pay-api-finder",
+      "description": "Search, fetch, and install Polymer Pay API skills. Self-contained skill management tool.",
+      "homepage": "https://github.com/dpbmaverick98/polymer-pay-apis/tree/main/skills/polymer-pay-api-finder",
       "subcategory": "tool",
       "tag": "finder",
-      "provider": "obul"
+      "provider": "polymer-pay"
     },
     {
-      "name": "obul-api-errors",
-      "category": "obul",
-      "skill": "obul-api-errors",
-      "description": "Reference guide for HTTP error codes returned by the Obul proxy",
-      "homepage": "https://github.com/obulai/obul-apis/tree/main/skills/obul-api-errors",
+      "name": "polymer-pay-api-errors",
+      "category": "polymer-pay",
+      "skill": "polymer-pay-api-errors",
+      "description": "Reference guide for HTTP error codes returned by the Polymer Pay proxy",
+      "homepage": "https://github.com/polymerpay/polymer-pay-apis/tree/main/skills/polymer-pay-api-errors",
       "subcategory": "tool",
       "tag": "reference",
       "provider": "dynamic"
     },
     {
-      "name": "obul-api-optimizer",
-      "category": "obul",
-      "skill": "obul-api-optimizer",
+      "name": "polymer-pay-api-optimizer",
+      "category": "polymer-pay",
+      "skill": "polymer-pay-api-optimizer",
       "description": "Find cheapest API providers, compare pricing, audit API usage for cost savings",
-      "homepage": "https://github.com/obulai/obul-apis/tree/main/skills/obul-api-optimizer",
+      "homepage": "https://github.com/polymerpay/polymer-pay-apis/tree/main/skills/polymer-pay-api-optimizer",
       "subcategory": "tool",
       "tag": "pricing",
-      "provider": "obul"
+      "provider": "polymer-pay"
     },
     {
-      "name": "obul-cli",
-      "category": "obul",
-      "skill": "obul-cli",
-      "description": "obulx CLI for making paid x402 API calls through the Obul proxy with OAuth device flow or API key auth",
-      "homepage": "https://obul.ai",
+      "name": "polymer-pay-cli",
+      "category": "polymer-pay",
+      "skill": "polymer-pay-cli",
+      "description": "polymerpay CLI for making paid x402 API calls through the Polymer Pay proxy with OAuth device flow or API key auth",
+      "homepage": "https://pay.polymerlabs.org/",
       "endpoints": [
         {
-          "path": "obulx login",
+          "path": "polymerpay login",
           "method": "CLI",
           "price": "$0.00",
           "description": "OAuth device flow authentication"
         },
         {
-          "path": "obulx whoami",
+          "path": "polymerpay whoami",
           "method": "CLI",
           "price": "$0.00",
           "description": "Print current authenticated user"
         },
         {
-          "path": "obulx logout",
+          "path": "polymerpay logout",
           "method": "CLI",
           "price": "$0.00",
           "description": "Revoke session and clear credentials"
         },
         {
-          "path": "obulx <url>",
+          "path": "polymerpay <url>",
           "method": "CLI",
           "price": "Varies",
           "description": "Proxy request \u2014 price depends on upstream endpoint"
@@ -103,7 +103,7 @@
     {
       "name": "pinata",
       "category": "coding",
-      "skill": "obul-pinata",
+      "skill": "polymer-pay-pinata",
       "description": "Pin files to IPFS and retrieve them by CID",
       "homepage": "https://pinata.cloud",
       "endpoints": [
@@ -133,7 +133,7 @@
     {
       "name": "didit",
       "category": "coding",
-      "skill": "obul-didit",
+      "skill": "polymer-pay-didit",
       "description": "Unified authentication API supporting 100+ providers with token management",
       "homepage": "https://didit.com",
       "endpoints": [
@@ -181,7 +181,7 @@
     {
       "name": "textbelt",
       "category": "coding",
-      "skill": "obul-textbelt",
+      "skill": "polymer-pay-textbelt",
       "description": "SMS messaging API without account configuration",
       "homepage": "https://textbelt.com",
       "endpoints": [
@@ -205,7 +205,7 @@
     {
       "name": "chronos",
       "category": "coding",
-      "skill": "obul-chronos",
+      "skill": "polymer-pay-chronos",
       "description": "Timezone conversion and current time service, IANA timezone listings",
       "homepage": "https://mavs-agent-army.fly.dev/api/chronos",
       "endpoints": [
@@ -241,7 +241,7 @@
     {
       "name": "firecrawl",
       "category": "productivity",
-      "skill": "obul-x402endpoints-firecrawl",
+      "skill": "polymer-pay-x402endpoints-firecrawl",
       "description": "Scrape URLs, crawl websites, map site URLs, extract structured data",
       "homepage": "https://www.firecrawl.dev",
       "endpoints": [
@@ -277,7 +277,7 @@
     {
       "name": "firecrawl",
       "category": "productivity",
-      "skill": "obul-stableenrich-firecrawl",
+      "skill": "polymer-pay-stableenrich-firecrawl",
       "description": "Scrape URLs and search the web with scraped content via StableEnrich",
       "homepage": "https://firecrawl.dev",
       "endpoints": [
@@ -301,7 +301,7 @@
     {
       "name": "x402engine-web",
       "category": "productivity",
-      "skill": "obul-x402engine-web",
+      "skill": "polymer-pay-x402engine-web",
       "description": "Quick single-page scrape to markdown or webpage screenshot",
       "homepage": "https://x402engine.app",
       "endpoints": [
@@ -337,7 +337,7 @@
     {
       "name": "aviato",
       "category": "productivity",
-      "skill": "obul-aviato",
+      "skill": "polymer-pay-aviato",
       "description": "AI-powered web scraping and data extraction with structured output",
       "homepage": "https://aviato.ai",
       "endpoints": [
@@ -499,7 +499,7 @@
     {
       "name": "notte",
       "category": "productivity",
-      "skill": "obul-notte",
+      "skill": "polymer-pay-notte",
       "description": "AI content extraction from documents, PDFs, and web pages",
       "homepage": "https://notte.io",
       "endpoints": [
@@ -601,7 +601,7 @@
     {
       "name": "olostep",
       "category": "productivity",
-      "skill": "obul-olostep",
+      "skill": "polymer-pay-olostep",
       "description": "AI-powered web search, extraction, and custom research agents",
       "homepage": "https://olostep.com",
       "endpoints": [
@@ -685,7 +685,7 @@
     {
       "name": "riveter",
       "category": "productivity",
-      "skill": "obul-riveter",
+      "skill": "polymer-pay-riveter",
       "description": "Web search, scraping, and data extraction API with structured output",
       "homepage": "https://riveter.com",
       "endpoints": [
@@ -727,7 +727,7 @@
     {
       "name": "scrapegraph",
       "category": "productivity",
-      "skill": "obul-scrapegraph",
+      "skill": "polymer-pay-scrapegraph",
       "description": "AI-powered web scraping and content extraction",
       "homepage": "https://scrapegraph.ai",
       "endpoints": [
@@ -805,7 +805,7 @@
     {
       "name": "firecrawl-search",
       "category": "productivity",
-      "skill": "obul-firecrawl-search",
+      "skill": "polymer-pay-firecrawl-search",
       "description": "Web search with auto-scraped markdown from results",
       "homepage": "https://www.firecrawl.dev",
       "endpoints": [
@@ -823,7 +823,7 @@
     {
       "name": "exa",
       "category": "productivity",
-      "skill": "obul-ortho-exa",
+      "skill": "polymer-pay-ortho-exa",
       "description": "AI-powered web search with semantic understanding, neural search, and research capabilities",
       "homepage": "https://exa.ai",
       "endpoints": [
@@ -877,7 +877,7 @@
     {
       "name": "exa",
       "category": "productivity",
-      "skill": "obul-stableenrich-exa",
+      "skill": "polymer-pay-stableenrich-exa",
       "description": "AI-powered web search with semantic understanding via StableEnrich",
       "homepage": "https://exa.ai",
       "endpoints": [
@@ -913,7 +913,7 @@
     {
       "name": "jina",
       "category": "productivity",
-      "skill": "obul-jina",
+      "skill": "polymer-pay-jina",
       "description": "Fast multilingual web search and SERP results",
       "homepage": "https://jina.ai",
       "endpoints": [
@@ -931,7 +931,7 @@
     {
       "name": "linkup",
       "category": "productivity",
-      "skill": "obul-linkup",
+      "skill": "polymer-pay-linkup",
       "description": "Web search and content fetching for AI applications with grounded data and source citations",
       "homepage": "https://linkup.so",
       "endpoints": [
@@ -955,7 +955,7 @@
     {
       "name": "parallel",
       "category": "productivity",
-      "skill": "obul-parallel",
+      "skill": "polymer-pay-parallel",
       "description": "Web research, content extraction, FindAll entity discovery for AI agents",
       "homepage": "https://parallel.ai",
       "endpoints": [
@@ -1039,7 +1039,7 @@
     {
       "name": "perplexity",
       "category": "productivity",
-      "skill": "obul-perplexity",
+      "skill": "polymer-pay-perplexity",
       "description": "AI-powered search with citations, chat completions, deep research",
       "homepage": "https://perplexity.ai",
       "endpoints": [
@@ -1081,7 +1081,7 @@
     {
       "name": "tavily",
       "category": "productivity",
-      "skill": "obul-tavily",
+      "skill": "polymer-pay-tavily",
       "description": "Real-time search, web crawling, content extraction, comprehensive research",
       "homepage": "https://tavily.com",
       "endpoints": [
@@ -1129,7 +1129,7 @@
     {
       "name": "searchapi",
       "category": "productivity",
-      "skill": "obul-searchapi",
+      "skill": "polymer-pay-searchapi",
       "description": "Real-time SERP scraping for Google, YouTube, Amazon, eBay, 100+ platforms",
       "homepage": "https://www.searchapi.io",
       "endpoints": [
@@ -1237,7 +1237,7 @@
     {
       "name": "valyu",
       "category": "productivity",
-      "skill": "obul-valyu",
+      "skill": "polymer-pay-valyu",
       "description": "AI-powered web search, content extraction, deep research with proprietary sources",
       "homepage": "https://valyu.ai",
       "endpoints": [
@@ -1327,7 +1327,7 @@
     {
       "name": "sybil",
       "category": "productivity",
-      "skill": "obul-sybil",
+      "skill": "polymer-pay-sybil",
       "description": "Unified search API combining Exa web search and xAI Grok capabilities",
       "homepage": "https://mavs-agent-army.fly.dev/api/sibyl",
       "endpoints": [
@@ -1411,7 +1411,7 @@
     {
       "name": "geo",
       "category": "productivity",
-      "skill": "obul-geo",
+      "skill": "polymer-pay-geo",
       "description": "GEO visibility tracking across 5 LLMs \u2014 brand mentions, sentiment, citations, share of voice",
       "homepage": "https://geo.x402endpoints.com",
       "endpoints": [
@@ -1459,7 +1459,7 @@
     {
       "name": "twit",
       "category": "social-media",
-      "skill": "obul-twit",
+      "skill": "polymer-pay-twit",
       "description": "Search X/Twitter, look up user profiles, read tweets, browse timelines, communities, followers",
       "homepage": "https://twit.sh",
       "endpoints": [
@@ -1567,7 +1567,7 @@
     {
       "name": "clawapi-x",
       "category": "social-media",
-      "skill": "obul-clawapi-x",
+      "skill": "polymer-pay-clawapi-x",
       "description": "X/Twitter API access for tweets, users, timelines, search, and communities",
       "homepage": "https://clawapis.com",
       "endpoints": [
@@ -1645,7 +1645,7 @@
     {
       "name": "neynar",
       "category": "social-media",
-      "skill": "obul-neynar",
+      "skill": "polymer-pay-neynar",
       "description": "Search Farcaster casts, user profiles, channels, and feeds",
       "homepage": "https://neynar.com",
       "endpoints": [
@@ -1687,7 +1687,7 @@
     {
       "name": "reddit",
       "category": "social-media",
-      "skill": "obul-stableenrich-reddit",
+      "skill": "polymer-pay-stableenrich-reddit",
       "description": "Search Reddit posts and fetch post comments",
       "homepage": "https://www.reddit.com",
       "endpoints": [
@@ -1711,7 +1711,7 @@
     {
       "name": "scrape-creators",
       "category": "social-media",
-      "skill": "obul-scrape-creators",
+      "skill": "polymer-pay-scrape-creators",
       "description": "Social media data extraction from 22+ platforms including TikTok, Instagram, YouTube, Twitter",
       "homepage": "https://scrapecreators.com",
       "endpoints": [
@@ -2353,7 +2353,7 @@
     {
       "name": "apollo",
       "category": "productivity",
-      "skill": "obul-ortho-apollo",
+      "skill": "polymer-pay-ortho-apollo",
       "description": "People and company enrichment, search, and prospecting with 270M+ contacts database",
       "homepage": "https://apollo.io",
       "endpoints": [
@@ -2419,7 +2419,7 @@
     {
       "name": "apollo",
       "category": "productivity",
-      "skill": "obul-stableenrich-apollo",
+      "skill": "polymer-pay-stableenrich-apollo",
       "description": "People and company enrichment via StableEnrich (Apollo 270M+ contacts)",
       "homepage": "https://apollo.io",
       "endpoints": [
@@ -2455,7 +2455,7 @@
     {
       "name": "hunter",
       "category": "productivity",
-      "skill": "obul-ortho-hunter",
+      "skill": "polymer-pay-ortho-hunter",
       "description": "Email finder, verifier, domain search, and company enrichment",
       "homepage": "https://hunter.io",
       "endpoints": [
@@ -2515,7 +2515,7 @@
     {
       "name": "hunter",
       "category": "productivity",
-      "skill": "obul-stableenrich-hunter",
+      "skill": "polymer-pay-stableenrich-hunter",
       "description": "Email verification via StableEnrich",
       "homepage": "https://hunter.io",
       "endpoints": [
@@ -2533,7 +2533,7 @@
     {
       "name": "brand-dev",
       "category": "productivity",
-      "skill": "obul-brand-dev",
+      "skill": "polymer-pay-brand-dev",
       "description": "Brand development intelligence, company signals, and competitive analysis",
       "homepage": "https://brand.dev",
       "endpoints": [
@@ -2623,7 +2623,7 @@
     {
       "name": "coresignal",
       "category": "productivity",
-      "skill": "obul-coresignal",
+      "skill": "polymer-pay-coresignal",
       "description": "B2B contact data, company employee directories, recruitment intelligence",
       "homepage": "https://coresignal.com",
       "endpoints": [
@@ -2761,7 +2761,7 @@
     {
       "name": "ocean",
       "category": "productivity",
-      "skill": "obul-ocean",
+      "skill": "polymer-pay-ocean",
       "description": "Company and people search, enrichment, and discovery with lookalike matching and B2B intelligence",
       "homepage": "https://ocean.io",
       "endpoints": [
@@ -2821,7 +2821,7 @@
     {
       "name": "openmart",
       "category": "productivity",
-      "skill": "obul-openmart",
+      "skill": "polymer-pay-openmart",
       "description": "Local business search, enrichment, and lead intelligence for 30M+ businesses",
       "homepage": "https://openmart.ai",
       "endpoints": [
@@ -2857,7 +2857,7 @@
     {
       "name": "peopledatalabs",
       "category": "productivity",
-      "skill": "obul-peopledatalabs",
+      "skill": "polymer-pay-peopledatalabs",
       "description": "Enrich, search, and clean person and company data from the world's largest dataset",
       "homepage": "https://peopledatalabs.com",
       "endpoints": [
@@ -2905,7 +2905,7 @@
     {
       "name": "predictleads",
       "category": "productivity",
-      "skill": "obul-predictleads",
+      "skill": "polymer-pay-predictleads",
       "description": "Company intelligence with job openings, news events, financing events, technology detections",
       "homepage": "https://predictleads.com",
       "endpoints": [
@@ -3055,7 +3055,7 @@
     {
       "name": "sixtyfour",
       "category": "productivity",
-      "skill": "obul-sixtyfour",
+      "skill": "polymer-pay-sixtyfour",
       "description": "Build custom research agents to enrich people and company data with real-time signals",
       "homepage": "https://sixtyfour.ai",
       "endpoints": [
@@ -3091,7 +3091,7 @@
     {
       "name": "tomba",
       "category": "productivity",
-      "skill": "obul-tomba",
+      "skill": "polymer-pay-tomba",
       "description": "Email finding and verification API, discover company technologies",
       "homepage": "https://tomba.io",
       "endpoints": [
@@ -3217,7 +3217,7 @@
     {
       "name": "logo",
       "category": "productivity",
-      "skill": "obul-logo",
+      "skill": "polymer-pay-logo",
       "description": "Company logo and brand search by domain",
       "homepage": "https://logo.dev",
       "endpoints": [
@@ -3235,7 +3235,7 @@
     {
       "name": "clado",
       "category": "productivity",
-      "skill": "obul-stableenrich-clado",
+      "skill": "polymer-pay-stableenrich-clado",
       "description": "LinkedIn scraping and contact enrichment via StableEnrich",
       "homepage": "https://clado.io",
       "endpoints": [
@@ -3259,7 +3259,7 @@
     {
       "name": "contactout",
       "category": "productivity",
-      "skill": "obul-contactout",
+      "skill": "polymer-pay-contactout",
       "description": "Find email addresses, phone numbers, and LinkedIn enrichment for sales and recruitment intelligence",
       "homepage": "https://contactout.com",
       "endpoints": [
@@ -3313,7 +3313,7 @@
     {
       "name": "amadeus",
       "category": "entertainment",
-      "skill": "obul-stabletravel-amadeus",
+      "skill": "polymer-pay-stabletravel-amadeus",
       "description": "Search and book flights, hotels, activities, and airport transfers via Amadeus",
       "homepage": "https://stabletravel.dev",
       "endpoints": [
@@ -3505,7 +3505,7 @@
     {
       "name": "flightaware",
       "category": "entertainment",
-      "skill": "obul-stabletravel-flightaware",
+      "skill": "polymer-pay-stabletravel-flightaware",
       "description": "Real-time flight tracking, airport operations, historical flight data, and disruption statistics",
       "homepage": "https://flightaware.com",
       "endpoints": [
@@ -3751,7 +3751,7 @@
     {
       "name": "google-maps",
       "category": "entertainment",
-      "skill": "obul-stableenrich-google-maps",
+      "skill": "polymer-pay-stableenrich-google-maps",
       "description": "Place search, nearby search, and place details via StableEnrich",
       "homepage": "https://maps.google.com",
       "endpoints": [
@@ -3799,7 +3799,7 @@
     {
       "name": "nansen",
       "category": "coding",
-      "skill": "obul-nansen",
+      "skill": "polymer-pay-nansen",
       "description": "Smart money analytics, whale tracking, token net flows, DEX trades by labeled wallets",
       "homepage": "https://www.nansen.ai/api",
       "endpoints": [
@@ -3829,7 +3829,7 @@
     {
       "name": "x402engine-chain",
       "category": "coding",
-      "skill": "obul-x402engine-chain",
+      "skill": "polymer-pay-x402engine-chain",
       "description": "Wallet balances, transactions, PnL, ENS resolution, token prices, tx simulation",
       "homepage": "https://x402engine.app",
       "endpoints": [
@@ -3901,7 +3901,7 @@
     {
       "name": "dome",
       "category": "coding",
-      "skill": "obul-dome",
+      "skill": "polymer-pay-dome",
       "description": "Prediction market data from Polymarket, Kalshi, sports markets, crypto prices",
       "homepage": "https://dome.ai",
       "endpoints": [
@@ -4015,7 +4015,7 @@
     {
       "name": "spraay",
       "category": "coding",
-      "skill": "obul-spraay",
+      "skill": "polymer-pay-spraay",
       "description": "Full-stack DeFi infrastructure with AI inference (Claude Opus/Sonnet 4.6), swaps, oracles, bridges, payroll, escrow, analytics, and 50+ endpoints",
       "homepage": "https://gateway.spraay.app",
       "endpoints": [
@@ -4261,7 +4261,7 @@
     {
       "name": "x402engine-image",
       "category": "entertainment",
-      "skill": "obul-x402engine-image",
+      "skill": "polymer-pay-x402engine-image",
       "description": "Generate images with FLUX models or text-in-image with Ideogram",
       "homepage": "https://x402engine.app",
       "endpoints": [
@@ -4291,7 +4291,7 @@
     {
       "name": "x402engine-audio",
       "category": "entertainment",
-      "skill": "obul-x402engine-audio",
+      "skill": "polymer-pay-x402engine-audio",
       "description": "Text-to-speech with OpenAI/ElevenLabs, audio transcription with Deepgram",
       "homepage": "https://x402engine.app",
       "endpoints": [
@@ -4321,7 +4321,7 @@
     {
       "name": "genbase",
       "category": "entertainment",
-      "skill": "obul-genbase",
+      "skill": "polymer-pay-genbase",
       "description": "AI video generation with Sora 2, xAI Grok Imagine, and GPT Image",
       "homepage": "https://www.genbase.fun",
       "endpoints": [
@@ -4369,7 +4369,7 @@
     {
       "name": "tavus",
       "category": "entertainment",
-      "skill": "obul-tavus",
+      "skill": "polymer-pay-tavus",
       "description": "AI-powered video generation and conversational video interfaces",
       "homepage": "https://tavus.io",
       "endpoints": [
@@ -4393,7 +4393,7 @@
     {
       "name": "zai",
       "category": "coding",
-      "skill": "obul-zai",
+      "skill": "polymer-pay-zai",
       "description": "GLM models for chat, translation, image/video generation, web search",
       "homepage": "https://zhipuai.cn",
       "endpoints": [
@@ -4465,7 +4465,7 @@
     {
       "name": "quiver",
       "category": "entertainment",
-      "skill": "obul-quiver",
+      "skill": "polymer-pay-quiver",
       "description": "AI SVG generation from text prompts and raster image vectorization via QuiverAI",
       "homepage": "https://quiver.ai",
       "endpoints": [
@@ -4507,7 +4507,7 @@
     {
       "name": "blackswan",
       "category": "entertainment",
-      "skill": "obul-blackswan",
+      "skill": "polymer-pay-blackswan",
       "description": "Real-time risk intelligence, market safety signals, precursor detection",
       "homepage": "https://x402.blackswan.wtf",
       "endpoints": [
@@ -4537,7 +4537,7 @@
     {
       "name": "precip",
       "category": "entertainment",
-      "skill": "obul-precip",
+      "skill": "polymer-pay-precip",
       "description": "Hyperlocal weather data with site-specific rainfall, temperature, humidity, wind, soil moisture",
       "homepage": "https://precip.ai",
       "endpoints": [

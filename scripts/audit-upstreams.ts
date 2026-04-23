@@ -79,8 +79,8 @@ interface CliOptions {
 
 // ── Constants ──────────────────────────────────────────────────────────────
 
-const PROXY_PREFIX = "https://proxy.obul.ai/proxy/https/";
-const SKIP_SKILLS = new Set(["obul-proxy", "obul-api-finder"]);
+const PROXY_PREFIX = "https://pay.polymerlabs.org/proxy/https/";
+const SKIP_SKILLS = new Set(["polymer-pay-proxy", "polymer-pay-api-finder"]);
 const REQUEST_TIMEOUT_MS = 15_000;
 const CONCURRENCY = 5;
 const REPO_ROOT = path.resolve(import.meta.dirname, "..");
@@ -144,7 +144,7 @@ function parseCliOptions(): CliOptions {
 function extractBaseUrl(content: string): string | null {
   // Matches both `Base URL: \`...\`` and `**Base URL:** \`...\``
   const match = content.match(
-    /\*?\*?Base URL:?\*?\*?\s*`(https:\/\/proxy\.obul\.ai\/proxy\/https\/[^`]+)`/
+    /\*?\*?Base URL:?\*?\*?\s*`(https:\/\/proxy\.polymer-pay\.ai\/proxy\/https\/[^`]+)`/
   );
   return match?.[1] ?? null;
 }
